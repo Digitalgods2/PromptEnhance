@@ -11,6 +11,13 @@ LM Studio**.
 
 📺 **[Watch a demo video](https://youtu.be/BFCDv93I3a4)**
 
+## Privacy
+
+PromptEnhance sends selected text directly to the cloud AI provider you configure,
+or to Ollama/LM Studio on your own device. It has no developer-operated backend,
+analytics, or prompt history. Read the
+[PromptEnhance Privacy Policy](https://digitalgods2.github.io/PromptEnhance/privacy-policy.html).
+
 ## Requirements
 
 - A Chromium-based browser: Google Chrome, Microsoft Edge, or Brave all work the same

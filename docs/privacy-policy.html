@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Privacy Policy for the PromptEnhance Chrome extension.">
+  <title>PromptEnhance Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f7f7fb;
+      --surface: #ffffff;
+      --text: #20202a;
+      --muted: #5f6170;
+      --border: #dedee8;
+      --accent: #6d28d9;
+      --accent-soft: #f1eafe;
+      --shadow: 0 18px 50px rgba(42, 31, 77, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #14131a;
+        --surface: #1d1b25;
+        --text: #f1eff8;
+        --muted: #bab6c8;
+        --border: #393545;
+        --accent: #c4a7ff;
+        --accent-soft: #302641;
+        --shadow: none;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    main {
+      width: min(860px, calc(100% - 32px));
+      margin: 48px auto;
+      padding: clamp(28px, 5vw, 64px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    h1,
+    h2 {
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(2rem, 6vw, 3.25rem);
+    }
+
+    h2 {
+      margin: 42px 0 12px;
+      font-size: 1.45rem;
+    }
+
+    h3 {
+      margin: 26px 0 8px;
+      font-size: 1.05rem;
+    }
+
+    p,
+    ul {
+      margin: 10px 0;
+    }
+
+    ul {
+      padding-left: 1.4rem;
+    }
+
+    li + li {
+      margin-top: 7px;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 0.18em;
+    }
+
+    code {
+      padding: 0.12em 0.35em;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      font-size: 0.92em;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .summary {
+      margin: 30px 0;
+      padding: 20px 22px;
+      border-radius: 14px;
+    }
+
+    .summary {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+    }
+
+    .summary p:first-child {
+      margin-top: 0;
+    }
+
+    .summary p:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-wrap {
+      margin: 18px 0;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 680px;
+    }
+
+    th,
+    td {
+      padding: 13px 15px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--accent-soft);
+      font-size: 0.9rem;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        width: 100%;
+        margin: 0;
+        border: 0;
+        border-radius: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>PromptEnhance Privacy Policy</h1>
+      <p class="meta"><strong>Effective date:</strong> July 27, 2026</p>
+      <p class="meta"><strong>Last updated:</strong> July 27, 2026</p>
+    </header>
+
+    <section class="summary" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Privacy at a glance</h2>
+      <ul>
+        <li>PromptEnhance does not operate a backend server and the developer does not receive your prompts, AI responses, API keys, or browsing activity.</li>
+        <li>The extension accesses text you select in an editable field. It sends that text only when you click <strong>Enhance</strong>.</li>
+        <li>If you choose a cloud AI provider, the selected text is sent directly to that provider. If you choose Ollama or LM Studio, it is sent to the local server on your device.</li>
+        <li>Provider settings and API keys are saved in Chrome's local extension storage. PromptEnhance does not store prompt or response history.</li>
+        <li>PromptEnhance has no advertising, analytics, tracking, sale of data, or developer-operated user accounts.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="scope-heading">
+      <h2 id="scope-heading">1. Scope and developer</h2>
+      <p>
+        This Privacy Policy describes how the PromptEnhance Chrome extension
+        ("PromptEnhance," "the extension") handles information. PromptEnhance is
+        published by Digital Gods ("we," "us," or "our").
+      </p>
+      <p>
+        This policy covers the extension itself. AI providers, local AI software,
+        GitHub, and websites where you use the extension operate under their own
+        terms and privacy policies.
+      </p>
+    </section>
+
+    <section aria-labelledby="data-heading">
+      <h2 id="data-heading">2. Information the extension accesses or handles</h2>
+
+      <h3>Selected text and generated text</h3>
+      <p>
+        PromptEnhance's content script runs on web pages so the extension can detect
+        a text selection inside an editable text field and display the Enhance
+        button. The extension temporarily accesses the exact text you select. When
+        you click Enhance, it sends that selected text, together with PromptEnhance's
+        built-in prompt-enhancement instruction, to the AI service you configured.
+        The generated response is returned to the page and replaces the selected
+        text.
+      </p>
+      <p>
+        Selected text is website content and user-generated content. It may contain
+        personal or sensitive information if you choose to include that information.
+        Do not enhance text that you do not want the selected AI provider to process.
+      </p>
+
+      <h3>AI service configuration and authentication information</h3>
+      <p>The extension stores the following configuration in <code>chrome.storage.local</code>:</p>
+      <ul>
+        <li>the selected AI provider;</li>
+        <li>the selected model identifier;</li>
+        <li>the API key entered for each provider; and</li>
+        <li>a loopback base URL for Ollama or LM Studio, if configured.</li>
+      </ul>
+      <p>
+        API keys are authentication information. A key is sent directly to the
+        applicable provider to authenticate model-list and enhancement requests. The
+        developer does not receive the key.
+      </p>
+
+      <h3>Information PromptEnhance does not collect</h3>
+      <p>
+        PromptEnhance does not intentionally read, collect, or store surrounding page
+        content, page URLs, browsing history, cookies, passwords entered on websites,
+        unselected form content, keystroke history, location, payment information,
+        contacts, or files. The extension does not create a PromptEnhance account.
+      </p>
+      <p>
+        PromptEnhance does not contain analytics, advertising, tracking pixels, crash
+        reporting, or telemetry. If a provider request fails, diagnostic information
+        may appear locally in Chrome's extension developer console. The extension
+        does not send those diagnostics to us.
+      </p>
+    </section>
+
+    <section aria-labelledby="purpose-heading">
+      <h2 id="purpose-heading">3. Why the information is used</h2>
+      <p>PromptEnhance handles information only to provide its single user-facing purpose:</p>
+      <ul>
+        <li>detecting an explicit selection in an editable field and showing the Enhance button;</li>
+        <li>sending the selected text to the AI provider or local AI server chosen by the user;</li>
+        <li>receiving the enhanced text and inserting it in place of the selection;</li>
+        <li>listing models available under the user's configured provider account; and</li>
+        <li>remembering the user's provider, model, API key, and local-server settings between browser sessions.</li>
+      </ul>
+      <p>
+        We do not use extension data for advertising, profiling, credit decisions,
+        marketing, unrelated product development, or training AI models.
+      </p>
+    </section>
+
+    <section aria-labelledby="processing-heading">
+      <h2 id="processing-heading">4. Where processing happens and who receives data</h2>
+
+      <h3>Cloud providers</h3>
+      <p>
+        When you select a cloud provider, PromptEnhance connects directly from the
+        extension to that provider over HTTPS. We do not proxy the request through a
+        Digital Gods server. The provider receives the selected text, PromptEnhance's
+        built-in enhancement instruction, the model identifier, the API credential,
+        and ordinary network metadata such as an IP address and request time.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">User-selected service</th>
+              <th scope="col">Direct recipient</th>
+              <th scope="col">Purpose</th>
+              <th scope="col">Provider information</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Anthropic (Claude)</td>
+              <td>Anthropic API</td>
+              <td>Model listing and prompt enhancement</td>
+              <td><a href="https://privacy.anthropic.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" rel="noreferrer">Anthropic API retention information</a></td>
+            </tr>
+            <tr>
+              <td>OpenAI</td>
+              <td>OpenAI API</td>
+              <td>Model listing and prompt enhancement</td>
+              <td><a href="https://platform.openai.com/docs/models/default-usage-policies-by-endpoint" rel="noreferrer">OpenAI API data controls</a> and <a href="https://openai.com/policies/privacy-policy/" rel="noreferrer">Privacy Policy</a></td>
+            </tr>
+            <tr>
+              <td>Google (Gemini)</td>
+              <td>Google Gemini API</td>
+              <td>Model listing and prompt enhancement</td>
+              <td><a href="https://ai.google.dev/gemini-api/terms" rel="noreferrer">Gemini API Terms</a>, <a href="https://ai.google.dev/gemini-api/docs/zdr" rel="noreferrer">retention information</a>, and <a href="https://policies.google.com/privacy" rel="noreferrer">Google Privacy Policy</a></td>
+            </tr>
+            <tr>
+              <td>OpenRouter</td>
+              <td>OpenRouter and the model provider that OpenRouter routes the request to</td>
+              <td>Model listing, routing, and prompt enhancement</td>
+              <td><a href="https://openrouter.ai/privacy" rel="noreferrer">OpenRouter Privacy Policy</a> and <a href="https://openrouter.ai/docs/guides/privacy/data-collection" rel="noreferrer">data-collection documentation</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        OpenRouter is a routing service. If you choose it, OpenRouter may transfer
+        your request to an underlying model provider. The particular provider depends
+        on the model and routing options associated with your OpenRouter account.
+        Review OpenRouter's model-provider data policies before use.
+      </p>
+
+      <h3>Local providers</h3>
+      <p>
+        When you select Ollama or LM Studio, PromptEnhance sends the request to a
+        loopback address on your own device (for example,
+        <code>http://localhost:11434</code> or
+        <code>http://localhost:1234</code>). Prompt text and responses do not leave
+        the device through PromptEnhance in this configuration. The loopback
+        connection may use HTTP because it remains on the local device. Your
+        installation and configuration of Ollama or LM Studio are governed by those
+        products' terms and settings.
+      </p>
+    </section>
+
+    <section aria-labelledby="storage-heading">
+      <h2 id="storage-heading">5. Storage and retention</h2>
+      <ul>
+        <li>
+          <strong>Selected text and AI responses:</strong> PromptEnhance holds them
+          only in memory for the active enhancement request and does not write them
+          to extension storage or maintain a history. The resulting text remains in
+          the website field where the user requested the replacement, subject to the
+          website's own data practices.
+        </li>
+        <li>
+          <strong>Provider settings and API keys:</strong> These remain in Chrome's
+          local extension storage until the user changes them, clears the extension's
+          stored data, or removes the extension. They are not synchronized by
+          PromptEnhance and are not separately encrypted by the extension.
+        </li>
+        <li>
+          <strong>Developer systems:</strong> We do not receive or retain prompts,
+          responses, API keys, configuration, or extension usage logs because
+          PromptEnhance has no developer-operated backend or telemetry.
+        </li>
+      </ul>
+      <p>
+        A cloud AI provider may retain request content and technical metadata under
+        its own terms, account plan, security requirements, and user-controlled
+        settings. Provider retention periods can change and are not controlled by
+        PromptEnhance. Users should review the current provider materials linked
+        above. With OpenRouter, users should also review the policy of the underlying
+        model provider.
+      </p>
+      <p>As of the effective date of this policy, the providers describe their standard practices as follows:</p>
+      <ul>
+        <li>
+          <strong>Anthropic:</strong> Standard Anthropic API inputs and outputs are
+          deleted from its backend within 30 days, subject to zero-data-retention
+          arrangements and longer retention for policy enforcement or legal
+          obligations.
+        </li>
+        <li>
+          <strong>OpenAI:</strong> OpenAI API abuse-monitoring logs may contain
+          prompts and responses and are retained for up to 30 days by default, unless
+          law requires longer retention or the user's account has an approved
+          modified-monitoring or zero-data-retention control.
+        </li>
+        <li>
+          <strong>Google Gemini:</strong> Practices differ between unpaid and paid
+          API service and any approved zero-data-retention configuration. Google
+          states that unpaid-service content may be used to improve its services and
+          may be reviewed by humans, while paid-service prompts and responses are not
+          used for product improvement and are logged for a limited period for abuse
+          prevention and legal compliance.
+        </li>
+        <li>
+          <strong>OpenRouter:</strong> OpenRouter states that prompt and response
+          content is not stored unless the account owner opts into input/output
+          logging or use of inputs/outputs; it retains request metadata. If private
+          input/output logging is enabled, OpenRouter currently states that content
+          is retained for at least three months and may remain longer until deletion
+          is requested. The underlying model provider has its own retention policy.
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="sharing-heading">
+      <h2 id="sharing-heading">6. Sharing, sale, and transfers</h2>
+      <p>
+        We do not sell, rent, license, or trade user data. We do not share data with
+        advertisers, data brokers, analytics companies, or other third parties.
+        PromptEnhance transfers selected text and authentication information only to
+        the service the user selected, as necessary to provide prompt enhancement or
+        retrieve that account's available model list.
+      </p>
+      <p>
+        The developer does not permit humans to read extension user data because the
+        developer never receives that data. Personnel of a selected provider may
+        access request content where permitted by that provider's terms, for example
+        for abuse prevention, support, or legal compliance.
+      </p>
+    </section>
+
+    <section aria-labelledby="security-heading">
+      <h2 id="security-heading">7. Security</h2>
+      <p>
+        Cloud-provider requests use HTTPS encryption in transit. Local-provider
+        requests are restricted by the extension to loopback hosts on the user's
+        device. API keys and settings are isolated in Chrome's extension storage and
+        are sent only to the configured provider endpoint when needed.
+      </p>
+      <p>
+        No system can guarantee absolute security. Users should secure their Chrome
+        profile and operating-system account, use provider keys with the narrowest
+        practical permissions and spending limits, rotate any key they believe has
+        been exposed, and avoid selecting confidential text unless the selected
+        provider is appropriate for that information.
+      </p>
+    </section>
+
+    <section aria-labelledby="controls-heading">
+      <h2 id="controls-heading">8. User choices, access, correction, and deletion</h2>
+      <ul>
+        <li>
+          <strong>Access or correct local settings:</strong> Open PromptEnhance's
+          Options page to view or replace the active provider, model, API key, and
+          local base URL.
+        </li>
+        <li>
+          <strong>Delete local extension data:</strong> Remove PromptEnhance from
+          Chrome, or clear the extension's stored site data using Chrome's extension
+          or browser-data controls.
+        </li>
+        <li>
+          <strong>Revoke authentication:</strong> Revoke or rotate an API key in the
+          applicable provider's account dashboard.
+        </li>
+        <li>
+          <strong>Provider data requests:</strong> Contact the selected cloud
+          provider to request access, correction, or deletion of information that
+          provider controls. We cannot retrieve or delete data held by a provider
+          because requests use the user's own provider account and do not pass
+          through our systems.
+        </li>
+      </ul>
+      <p>
+        You may also contact us using the address in Section 11. Because we do not
+        receive extension data, we generally have no prompt, response, API-key, or
+        usage record to access, correct, or delete.
+      </p>
+    </section>
+
+    <section aria-labelledby="hosting-heading">
+      <h2 id="hosting-heading">9. Privacy-policy page hosting</h2>
+      <p>
+        This privacy-policy page is hosted using GitHub Pages. This page does not
+        include developer-added analytics, advertising, tracking pixels, web forms,
+        or third-party scripts. GitHub may process standard website-access data, such
+        as IP address, device information, referring page, and request time, under
+        the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">GitHub General Privacy Statement</a>.
+        Visiting this page is separate from using the PromptEnhance extension; the
+        extension does not send prompts or extension usage data to GitHub.
+      </p>
+    </section>
+
+    <section aria-labelledby="limited-use-heading">
+      <h2 id="limited-use-heading">10. Chrome Web Store Limited Use disclosure</h2>
+      <p>
+        PromptEnhance's use and transfer of user data is limited to providing and
+        improving its single purpose of user-requested prompt enhancement.
+        PromptEnhance's use of information received from Google APIs will adhere to
+        the Chrome Web Store User Data Policy, including the Limited Use
+        requirements.
+      </p>
+    </section>
+
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">11. Contact</h2>
+      <p>
+        For privacy questions or requests, contact Digital Gods at:
+        <a href="mailto:support@digitalgods.ai">support@digitalgods.ai</a>.
+      </p>
+      <p>
+        If you contact us, we will use the information in your message only to
+        respond to your request, protect the extension or users, and meet legal
+        obligations. We retain privacy correspondence only as long as reasonably
+        necessary for those purposes.
+      </p>
+    </section>
+
+    <section aria-labelledby="changes-heading">
+      <h2 id="changes-heading">12. Changes to this policy</h2>
+      <p>
+        We may update this policy when PromptEnhance's features, data practices,
+        providers, or legal obligations change. We will post the revised policy at
+        this URL and update the "Last updated" date. If a change materially affects
+        how the extension handles user data, we will provide any additional notice
+        or consent required by the Chrome Web Store policies or applicable law.
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        PromptEnhance is an independent extension. Anthropic, OpenAI, Google,
+        OpenRouter, Ollama, LM Studio, Chrome, and GitHub are trademarks or services
+        of their respective owners.
+      </p>
+    </footer>
+  </main>
+</body>
+</html>

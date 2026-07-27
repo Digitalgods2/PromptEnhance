@@ -66,7 +66,7 @@ to confirm it still works.
 **Single purpose** (required field — Chrome rejects listings with more than one):
 > PromptEnhance has a single purpose: rewriting user-selected text in place into a
 > stronger AI prompt, by sending it to an AI provider the user personally configures
-> with their own API key.
+> with their own API key. The use can also select Local Models using LMStudio or Ollama.
 
 **Short description** (search results, ≤132 characters — this is 115):
 > Select any text, click Enhance, and get a sharper AI prompt back in place — using
@@ -85,7 +85,7 @@ to confirm it still works.
 >
 > Undo works exactly like any other edit (Ctrl+Z) if you don't like the result.
 
-**Privacy policy URL:** https://digitalgods.ai/privacy
+**Privacy policy URL:** https://digitalgods2.github.io/PromptEnhance/privacy-policy.html
 
 ## Permission justifications
 
@@ -123,11 +123,27 @@ The dashboard requires a written justification for each sensitive permission. Dr
 ## Data usage disclosure
 
 The dashboard's "Privacy practices" tab will ask you to declare what user data the
-extension collects/uses. Based on actual behavior: PromptEnhance transmits **website
-content** (specifically, the text the user selects) to whichever third-party AI
-provider the user personally configures with their own API key — never to a server
-we operate, never for advertising, never sold. No other category (location, health,
-financial info, browsing history, personal communications) applies.
+extension collects/uses. Based on actual behavior, disclose at least:
+
+- **Website content / user-generated content:** the exact text the user selects in an
+  editable field. It is sent only after the user clicks Enhance, directly to the
+  cloud AI provider the user configured, or to an Ollama/LM Studio server on the
+  user's own device.
+- **Authentication information:** the API key the user supplies for each cloud
+  provider. Keys are stored in `chrome.storage.local` and sent directly to the
+  applicable provider for authentication. They are never sent to a server we
+  operate.
+
+If the live form separately lists **form data** or **personal communications**, read
+the category definitions carefully. Selected text can come from a form or message
+composer even though PromptEnhance does not inspect surrounding or unselected
+content. Do not state that the extension handles no authentication information: API
+keys are credentials.
+
+The extension does not collect data for advertising or analytics, does not sell user
+data, and does not transmit browsing history, page URLs, cookies, location, health
+information, or financial information. OpenRouter is both a recipient and a router;
+when selected, it may forward the request to the underlying model provider.
 
 **Google's exact form wording/categories change over time** — I can't fill out or
 submit that form (it requires your authenticated dashboard session), so treat the
@@ -163,8 +179,9 @@ These require your own Google account and can't be automated on your behalf:
 3. Fill in the listing fields using the copy above (category, descriptions).
 4. Upload the screenshots from `store-assets/screenshots/`.
 5. Fill in the **Privacy practices** tab: paste in the permission justifications
-   above, declare the website-content data usage, and set the privacy policy URL to
-   https://digitalgods.ai/privacy.
+   above, declare the website-content/user-generated-content and authentication-
+   information usage described above, and set the privacy policy URL to
+   https://digitalgods2.github.io/PromptEnhance/privacy-policy.html.
 6. Submit for review. Google's review for a new item typically takes a few days;
    expect possible back-and-forth if a reviewer wants more detail on the broad host
    permissions — the justifications above are written to preempt the most common
