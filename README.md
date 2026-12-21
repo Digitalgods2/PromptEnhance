@@ -209,4 +209,16 @@ more quantized model rather than waiting it out.
 
 ---
 
-Copyright © 2026 digitalgods.ai. All rights reserved.
+## License
+
+PromptEnhance is free and open source under the **MIT License**. The full text is in the [LICENSE](LICENSE) file.
+
+Copyright (c) 2026 Digital Gods
+
+In plain terms:
+
+- **You may** use, copy, change and share it, and include it in your own projects, including commercial ones, free of charge.
+- **You must** keep the copyright line above ("Copyright (c) 2026 Digital Gods") and the license text with every copy you share and in any project that includes all or a substantial part of this code.
+- **No warranty:** the software comes as is, and the authors are not liable for any problem it causes.
+
+This summary is for convenience. If it differs from the [LICENSE](LICENSE) file, the LICENSE file is what applies.
