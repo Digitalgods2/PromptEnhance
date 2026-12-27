@@ -92,7 +92,8 @@ to confirm it still works.
 The dashboard requires a written justification for each sensitive permission. Drafts:
 
 - **Host permissions** (`api.anthropic.com`, `api.openai.com`,
-  `generativelanguage.googleapis.com`, `openrouter.ai`, `localhost`/`127.0.0.1`):
+  `generativelanguage.googleapis.com`, `openrouter.ai`, loopback
+  `localhost`/`127.0.0.1`/`[::1]` over HTTP and HTTPS):
   > These are the direct API endpoints for the AI providers the user explicitly
   > configures (Anthropic, OpenAI, Google Gemini, OpenRouter) and for local AI
   > servers (Ollama, LM Studio) running on the user's own machine. Host permission is

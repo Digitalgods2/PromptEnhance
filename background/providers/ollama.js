@@ -1,4 +1,5 @@
 import { fetchWithTimeout, errorForResponse } from '../../shared/fetch-timeout.js';
+import { normalizeLocalBaseUrl } from '../../shared/base-url.js';
 
 const DEFAULT_BASE_URL = 'http://localhost:11434';
 
@@ -14,7 +15,7 @@ const ORIGIN_BLOCKED_MESSAGE =
   'README for per-OS instructions.';
 
 function baseUrlOf(baseUrl) {
-  return (baseUrl || DEFAULT_BASE_URL).replace(/\/+$/, '');
+  return normalizeLocalBaseUrl(baseUrl, DEFAULT_BASE_URL);
 }
 
 function authHeaders(apiKey) {
@@ -26,6 +27,7 @@ function authHeaders(apiKey) {
 export async function call({ model, baseUrl, apiKey }, userText, systemPrompt) {
   const response = await fetchWithTimeout(`${baseUrlOf(baseUrl)}/api/chat`, {
     method: 'POST',
+    redirect: 'error',
     headers: { 'content-type': 'application/json', ...authHeaders(apiKey) },
     body: JSON.stringify({
       model,
@@ -51,6 +53,7 @@ export async function call({ model, baseUrl, apiKey }, userText, systemPrompt) {
 
 export async function listModels({ baseUrl, apiKey }) {
   const response = await fetchWithTimeout(`${baseUrlOf(baseUrl)}/api/tags`, {
+    redirect: 'error',
     headers: { ...authHeaders(apiKey) },
   }, 15000);
   if (!response.ok) throw await errorForResponse(response, { 403: ORIGIN_BLOCKED_MESSAGE });

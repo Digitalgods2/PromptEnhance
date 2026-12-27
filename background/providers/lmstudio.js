@@ -1,9 +1,10 @@
 import { fetchWithTimeout, errorForResponse } from '../../shared/fetch-timeout.js';
+import { normalizeLocalBaseUrl } from '../../shared/base-url.js';
 
 const DEFAULT_BASE_URL = 'http://localhost:1234';
 
 function baseUrlOf(baseUrl) {
-  return (baseUrl || DEFAULT_BASE_URL).replace(/\/+$/, '');
+  return normalizeLocalBaseUrl(baseUrl, DEFAULT_BASE_URL);
 }
 
 // LM Studio's local server is OpenAI-compatible (same /v1/chat/completions and
@@ -12,6 +13,7 @@ function baseUrlOf(baseUrl) {
 export async function call({ model, baseUrl, apiKey }, userText, systemPrompt) {
   const response = await fetchWithTimeout(`${baseUrlOf(baseUrl)}/v1/chat/completions`, {
     method: 'POST',
+    redirect: 'error',
     headers: {
       'content-type': 'application/json',
       authorization: `Bearer ${apiKey || 'lm-studio'}`,
@@ -39,6 +41,7 @@ export async function call({ model, baseUrl, apiKey }, userText, systemPrompt) {
 
 export async function listModels({ baseUrl, apiKey }) {
   const response = await fetchWithTimeout(`${baseUrlOf(baseUrl)}/v1/models`, {
+    redirect: 'error',
     headers: { authorization: `Bearer ${apiKey || 'lm-studio'}` },
   }, 15000);
 
