@@ -87,7 +87,8 @@ Ollama runs models locally, so there's no key and nothing leaves your machine.
    ollama` to check, or run `ollama serve` manually).
 4. In PromptEnhance's Options, set Provider to **Ollama (local)**. The default
    **Base URL** of `http://localhost:11434` works for a standard local install — only
-   change it if you've configured Ollama to listen elsewhere.
+   change it if you've configured Ollama to listen on another loopback address or
+   port (`localhost`, `127.0.0.1`, or `[::1]`, using `http://` or `https://`).
 5. Click **Refresh models** to list what you've pulled, pick one, Save.
 
 #### If Ollama rejects the extension's requests (403 / "Invalid API key")
@@ -128,7 +129,8 @@ speaks the same API shape as OpenAI, so it plugs in the same way Ollama does.
    `http://localhost:1234` by default.
 4. In PromptEnhance's Options, set Provider to **LM Studio (local)**. The default
    **Base URL** of `http://localhost:1234` matches LM Studio's default — only change
-   it if you've configured LM Studio to listen elsewhere.
+   it if you've configured LM Studio to listen on another loopback address or port
+   (`localhost`, `127.0.0.1`, or `[::1]`, using `http://` or `https://`).
 5. Click **Refresh models** to list what's loaded, pick one, Save.
 
 ### Reasoning models and "thinking" tokens
@@ -191,6 +193,9 @@ more quantized model rather than waiting it out.
 - **Model dropdown says "Failed to load models":** double check the API key, or for
   Ollama/LM Studio, that the local server is actually running (and its server tab
   started, for LM Studio) and reachable at the Base URL shown.
+- **Base URL is rejected:** Ollama and LM Studio Base URLs must use `http://` or
+  `https://` and point at `localhost`, `127.0.0.1`, or `[::1]`. Remote, LAN, and
+  metadata addresses are blocked.
 - **"Request timed out" error:** see [Timeouts](#timeouts) above for how long each
   provider is given before this fires.
 - **"Invalid API key" error on Ollama, even with no key set:** this is actually

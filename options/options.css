@@ -95,6 +95,11 @@ input, select {
   margin-top: -10px;
 }
 
+#baseUrl-row .hint {
+  font-weight: 400;
+  margin: 0;
+}
+
 .hint.error {
   color: #f87171;
 }

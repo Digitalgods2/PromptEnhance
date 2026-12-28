@@ -1,4 +1,5 @@
 import { STORAGE_KEY, MSG_LIST_MODELS } from '../shared/constants.js';
+import { normalizeLocalBaseUrl } from '../shared/base-url.js';
 
 const MODEL_HINTS = {
   anthropic: 'Pick a model below, or switch to Custom to type an id yourself.',
@@ -132,11 +133,22 @@ async function fetchModels({ silent } = {}) {
   modelsStatusEl.classList.remove('error');
   modelsStatusEl.textContent = 'Loading models…';
 
+  let baseUrl = baseUrlEl.value;
+  if (LOCAL_PROVIDERS.has(providerEl.value)) {
+    try {
+      baseUrl = normalizeLocalBaseUrl(baseUrl, DEFAULT_BASE_URLS[providerEl.value]);
+    } catch (err) {
+      modelsStatusEl.textContent = err.message || 'Base URL is not allowed.';
+      modelsStatusEl.classList.add('error');
+      return;
+    }
+  }
+
   const response = await chrome.runtime.sendMessage({
     type: MSG_LIST_MODELS,
     provider: providerEl.value,
     apiKey: apiKeyEl.value,
-    baseUrl: baseUrlEl.value,
+    baseUrl,
   });
 
   if (!response || !response.ok) {
@@ -185,13 +197,24 @@ form.addEventListener('submit', async (e) => {
   const provider = providerEl.value;
   const model = currentModelValue();
   const apiKey = apiKeyEl.value.trim();
-  const baseUrl = baseUrlEl.value.trim();
+  let baseUrl = baseUrlEl.value.trim();
   const keyRequired = !KEY_OPTIONAL_PROVIDERS.has(provider);
 
   if (!model || (keyRequired && !apiKey)) {
     statusEl.textContent = keyRequired ? 'Model and API key are required.' : 'Model is required.';
     statusEl.classList.add('error');
     return;
+  }
+
+  if (LOCAL_PROVIDERS.has(provider)) {
+    try {
+      baseUrl = normalizeLocalBaseUrl(baseUrl, DEFAULT_BASE_URLS[provider]);
+      baseUrlEl.value = baseUrl;
+    } catch (err) {
+      statusEl.textContent = err.message || 'Base URL is not allowed.';
+      statusEl.classList.add('error');
+      return;
+    }
   }
 
   byProvider = { ...byProvider, [provider]: { model, apiKey, baseUrl } };
